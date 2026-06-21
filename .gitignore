@@ -1,0 +1,81 @@
+# ============================================
+# MONOREPO .gitignore
+# Ignore build outputs, dependencies, and secrets
+# ============================================
+
+# Local documentation (NOT pushing to GitHub)
+_LOCAL_DOCS_DO_NOT_PUSH/
+
+# Deprecated/Duplicate folders
+mobile-app/
+
+# Environment variables (secrets)
+.env
+.env.local
+.env.*.local
+
+# Frontend (Next.js) - Node & Build
+frontend/node_modules/
+frontend/.next/
+frontend/dist/
+frontend/.turbo/
+frontend/out/
+
+# Frontend - IDEs
+frontend/.vscode/
+frontend/.idea/
+frontend/*.swp
+frontend/*.swo
+
+# Python virtual environments (all locations)
+venv/
+env/
+.venv/
+*/venv/
+*/env/
+
+# Backend - Python
+backend/venv/
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/dist/
+backend/build/
+
+# Backend - IDEs
+backend/.vscode/
+backend/.idea/
+
+# Mobile App - Node & Build
+mobile-app/node_modules/
+mobile-app/.expo/
+mobile-app/.expo-shared/
+mobile-app/dist/
+mobile-app/build/
+mobile-app/.eas/
+
+# Mobile App - IDEs
+mobile-app/.vscode/
+mobile-app/.idea/
+
+# IDE settings (project-specific)
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+.env.backup
+*.log
+
+# MCP & Local Claude Code files
+.mcp.json
+.claude/settings.local.json
+
+# Git
+.git/

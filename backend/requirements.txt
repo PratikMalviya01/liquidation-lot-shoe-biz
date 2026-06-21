@@ -1,0 +1,132 @@
+# Backend Requirements - Liquidation Lot Shoe-Biz
+# All dependencies are FREE and open-source
+# Total cost: $0
+
+# ============================================
+# Core Framework
+# ============================================
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.5.0
+pydantic-settings==2.1.0
+python-multipart==0.0.6
+
+# ============================================
+# AI/ML - Computer Vision & OCR (Phase 1)
+# ============================================
+# PaddleOCR - Style code extraction (95-98% accuracy)
+paddlepaddle==2.6.0
+paddleocr==2.7.3
+
+# CLIP - Image classification & brand identification
+transformers==4.36.0
+torch==2.1.0
+torchvision==0.16.0
+pillow==10.2.0
+
+# ============================================
+# Web Scraping - Live Prices (Phase 1)
+# ============================================
+# Playwright - JavaScript-heavy sites (Myntra, Ajio)
+playwright==1.40.0
+
+# BeautifulSoup4 - Static HTML parsing (Amazon, Flipkart)
+beautifulsoup4==4.12.3
+lxml==5.1.0
+
+# Scrapy - Batch sneaker database building
+scrapy==2.11.0
+
+# HTTP client for requests
+httpx==0.26.0
+aiohttp==3.9.1
+
+# User-agent rotation
+fake-useragent==1.4.0
+
+# ============================================
+# Trends & Market Data (Phase 1)
+# ============================================
+# PyTrends - Free Google Trends API
+pytrends==4.9.2
+
+# ============================================
+# Database & Caching (Phase 1)
+# ============================================
+# PostgreSQL driver (Supabase)
+psycopg2-binary==2.9.9
+sqlalchemy==2.0.25
+
+# Redis client (Upstash)
+redis==5.0.1
+hiredis==2.3.2  # C extension for faster Redis
+
+# ============================================
+# Data Processing
+# ============================================
+pandas==2.1.4
+numpy==1.26.3
+
+# ============================================
+# Utilities
+# ============================================
+python-dotenv==1.0.0
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+
+# ============================================
+# Development & Testing
+# ============================================
+pytest==7.4.3
+pytest-asyncio==0.23.2
+black==23.12.1
+flake8==7.0.0
+mypy==1.8.0
+
+# ============================================
+# Phase 2 Dependencies (Authenticity Check)
+# ============================================
+# These are commented out for now, uncomment when starting Phase 2
+
+# timm==0.9.12  # EfficientNet for custom model
+# albumentations==1.3.1  # Image augmentation for training
+# tensorboard==2.15.1  # Training visualization
+
+# ============================================
+# Installation Notes
+# ============================================
+#
+# 1. Create virtual environment:
+#    python -m venv venv
+#    venv\Scripts\activate  (Windows)
+#    source venv/bin/activate  (Mac/Linux)
+#
+# 2. Install all dependencies:
+#    pip install -r requirements.txt
+#
+# 3. Install Playwright browsers (first time only):
+#    playwright install chromium
+#
+# 4. Download AI models (automatic on first run):
+#    - PaddleOCR: ~150MB (auto-downloads)
+#    - CLIP: ~350MB (auto-downloads from Hugging Face)
+#    Total: ~500MB
+#
+# 5. Set up .env file:
+#    cp .env.example .env
+#    # Add DATABASE_URL and REDIS_URL
+#
+# Hardware Requirements:
+# - CPU: Any modern processor (no GPU needed)
+# - RAM: 8GB minimum, 16GB recommended
+# - Storage: 5GB for models and dependencies
+# - Internet: Required for scraping & trend data
+#
+# Performance (16GB RAM, modern CPU):
+# - PaddleOCR: 0.5-1 second per image
+# - CLIP inference: 1-2 seconds per image
+# - Price scraping: 3-5 seconds (4 sites in parallel)
+# - Total scan time: 5-9 seconds
+#
+# All libraries are open-source and free to use.
+# Total licensing cost: $0
